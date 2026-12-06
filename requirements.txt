@@ -1,0 +1,11 @@
+# Small Shop Inventory Management System - Python dependencies
+#
+# Install with:
+#     pip install -r requirements.txt
+#
+# Everything else the project imports (tkinter, hashlib, hmac, os, sys)
+# is part of the Python standard library.
+#
+# Tested on Python 3.14.2.
+
+mysql-connector-python==26.10.0

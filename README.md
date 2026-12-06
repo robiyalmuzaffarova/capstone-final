@@ -100,7 +100,8 @@ repeatedly without changing the demonstration data.
 
 - **Database:** `shop_inventory` on `127.0.0.1:3306`, user `root`, **no password**.
   If you set a root password, change `DB_CONFIG` at the top of `db.py` to match.
-- **Required package:** `mysql-connector-python` (already installed).
+- **Required package:** `mysql-connector-python`. Install it with
+  `pip install -r requirements.txt`.
 - The MySQL data directory lives at `C:\Users\Robiya\mysql\data`, deliberately
   **outside OneDrive** — a live database inside a synced folder gets corrupted.
 
